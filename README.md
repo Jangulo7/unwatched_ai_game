@@ -58,6 +58,61 @@ Each place and each ending stands for a real AI safety idea.
 ![Jo crossing a bridge](docs/bridge.jpg)
 ![A keeper at the sea gate](docs/keeper.jpg)
 
+## How it was made: one human, one model
+
+I directed and Claude Opus 5.6 built. I wrote no code. I gave goals, references and
+criticism in plain language, mostly English with some Spanish. The model turned them
+into code, tested it and showed me the result. We went through 18 saved versions and
+more than 20 rounds of messages in about six hours, breaks included.
+
+### What I gave the model
+
+| My input | What it changed |
+| --- | --- |
+| **Purpose:** a game that teaches AI risk | Each place and ending stands for a real AI safety idea |
+| **References:** screenshots, articles and written briefs on game design and art | A rainy night city, wet reflections, story and pacing |
+| **Player's view:** "not clear what should be done" | One written goal at a time, a gold trail and a compass |
+| **Missing energy:** "still not enough action" | Combat, dodging, flying and enemies |
+| **Taste:** cinematic realism, a warm and natural heroine | Every character and machine rebuilt |
+| **Bug reports:** a screenshot and one sentence | Fixes to walls, bridges, the camera, clothes and hands |
+
+### Who did what
+
+| Me | The model |
+| --- | --- |
+| Chose the purpose, style and priorities | Proposed the plot, setting and rules |
+| Played, looked and judged | Wrote the game code and the character tools |
+| Rejected what felt wrong | Turned short comments into technical causes |
+| Decided when it was good enough | Ran scripted tests of movement, fights and endings |
+
+### What the collaboration showed
+
+- **Short feedback was enough when it was specific.** "Is she missing a hand?" led the
+  model to a measuring error that had made the coat too wide.
+- **Systems came faster than faces.** A playable game with combat, a story and endings
+  took about two and a half hours. Much of the remaining time went on one character's
+  face, hair, hands and clothes.
+- **The model misjudged its own work.** It described one new smile as warm and real.
+  I saw a face that looked sinister. It also missed crossed eyes, a hidden hand and a
+  bag floating behind her back.
+- **Passing tests was not the same as being right.** The scripted tests covered rules
+  and collisions. Nobody had written a test for "does she look human?"
+- **I changed my mind too.** I asked for the cartoon version back, then stopped the
+  model halfway and kept the realistic one. Saved versions made that safe.
+- **Fixing one thing could break another.** Making the eyes almond-shaped first made
+  her look stern. Each change needed a fresh look.
+
+### Why this matters for AI safety
+
+The game asks what a system does when nobody is watching. Making it raised a related
+question: what does a system miss when it checks its own work? Here the model was
+fast, capable and sometimes confidently wrong. It wasn't hiding anything. It just
+couldn't see what I could see. Human oversight worked because I looked at the result
+itself, not only at the model's report.
+
+This is one project, not a controlled experiment. It shows what happened here, not how
+often it would happen.
+
 ## How it is built
 
 - One page, `index.html`, holds the game: rendering, physics, combat, story and interface.
