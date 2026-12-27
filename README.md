@@ -10,7 +10,9 @@ Under a lamp, machines act innocent. Their reflections can't.
 
 ## Play
 
-Open `index.html` through a web server. Double-clicking the file won't work, because browsers block local textures.
+**[Play it in your browser](https://jangulo7.github.io/unwatched_ai_game/)** — no install, no download.
+
+To run it locally instead, open `index.html` through a web server. Double-clicking the file won't work, because browsers block local textures.
 
 ```
 python3 -m http.server 8000
@@ -18,7 +20,7 @@ python3 -m http.server 8000
 
 Then visit http://localhost:8000. You need an internet connection, because three.js loads from a CDN. A computer with a graphics card is recommended.
 
-**To host it for free with GitHub Pages:** Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
+**Hosting:** this copy is served free by GitHub Pages, from branch `main`, folder `/ (root)` (Settings → Pages → Deploy from a branch). The empty `.nojekyll` file keeps Pages from filtering the asset files.
 
 ### Controls
 
