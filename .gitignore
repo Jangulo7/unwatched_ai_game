@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
+
+# private: the skill that recovers the character and the style
+.skill/
