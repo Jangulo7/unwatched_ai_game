@@ -60,10 +60,11 @@ Each place and each ending stands for a real AI safety idea.
 
 ## How it was made: one human, one model
 
-I directed and Claude Opus 5.6 built. I wrote no code. I gave goals, references and
-criticism in plain language, mostly English with some Spanish. The model turned them
-into code, tested it and showed me the result. We went through 18 saved versions and
-more than 20 rounds of messages in about six hours, breaks included.
+I directed and Claude Opus 5.6 built. I'm an AI engineer, but not a gamer, and
+for this project I chose to write no code. I gave goals, references and
+criticism in plain language, mostly English with some Spanish. The model turned
+them into code, tested it and showed me the result. We went through 18 saved
+versions and more than 20 rounds of messages in about six hours, breaks included.
 
 ### What I gave the model
 
@@ -85,22 +86,58 @@ more than 20 rounds of messages in about six hours, breaks included.
 | Rejected what felt wrong | Turned short comments into technical causes |
 | Decided when it was good enough | Ran scripted tests of movement, fights and endings |
 
-### What the collaboration showed
+### What I saw and the model missed
 
-- **Short feedback was enough when it was specific.** "Is she missing a hand?" led the
-  model to a measuring error that had made the coat too wide.
-- **Systems came faster than faces.** A playable game with combat, a story and endings
-  took about two and a half hours. Much of the remaining time went on one character's
-  face, hair, hands and clothes.
-- **The model misjudged its own work.** It described one new smile as warm and real.
-  I saw a face that looked sinister. It also missed crossed eyes, a hidden hand and a
-  bag floating behind her back.
-- **Passing tests was not the same as being right.** The scripted tests covered rules
-  and collisions. Nobody had written a test for "does she look human?"
-- **I changed my mind too.** I asked for the cartoon version back, then stopped the
-  model halfway and kept the realistic one. Saved versions made that safe.
-- **Fixing one thing could break another.** Making the eyes almond-shaped first made
-  her look stern. Each change needed a fresh look.
+| What I saw | What the model missed |
+| --- | --- |
+| A smile that looked sinister | It had described the smile as warm and real |
+| "Is she missing a hand?" | A measuring error had made the coat too wide, and it hid the hand |
+| Crossed eyes | It didn't notice them |
+| A bag floating behind her back | It didn't notice it |
+| A character that didn't look human enough | Its tests covered rules and collisions, not "does she look human?" |
+
+My engineering background isn't what caught these errors. I caught them by
+looking at the result and noticing that something felt wrong.
+
+**Not yet, or not ever?** I don't know. The model missed these errors in this
+project. A newer model, or the same one asked to check differently, might catch
+them. Human review should be tested again with each new model, not assumed or
+dropped.
+
+**It works both ways.** When I later asked the model to review the game for
+teaching, it pointed out something I hadn't mentioned: the game punishes players
+for reporting faults. People and models can miss different things.
+
+### What else the collaboration showed
+
+- **Short feedback was enough when it was specific.** One question about a hand
+  led the model to the real cause.
+- **Systems came faster than faces.** A playable game with combat, a story and
+  endings took about two and a half hours. Much of the remaining time went on one
+  character's face, hair, hands and clothes.
+- **I changed my mind too.** I asked for the cartoon version back, then stopped
+  the model halfway and kept the realistic one. Saved versions made that safe.
+- **Fixing one thing could break another.** Making the eyes almond-shaped first
+  made her look stern. Each change needed a fresh look.
+
+### Why this matters for AI safety
+
+The game asks what a system does when nobody is watching. Making it raised a
+related question: what does a system miss when it checks its own work? Here the
+model was fast, capable and sometimes confidently wrong. I saw no sign that it
+was hiding anything. It missed things that I noticed. Human oversight worked
+because I looked at the result itself, not only at the model's report.
+
+This is one project, not a controlled experiment. It shows what happened here,
+not how often it would happen.
+
+## Known limits
+
+- In the game, reporting a fault to Marea's makers erases your proof. This is a
+  story device, not advice. In real life, report faults and keep a copy of the
+  evidence.
+- If the page stays on "Building Salina…", your browser may not support 3D
+  graphics (WebGL). Try another browser or computer.
 
 ### Why this matters for AI safety
 
